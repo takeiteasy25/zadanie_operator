@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<polygon points="0.00,0.00 1200.00,0.00 1200.00,720.00 0.00,720.00" fill="#f6f2e9" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="36.00,36.00 1164.00,36.00 1164.00,684.00 36.00,684.00" fill="#f6f2e9" stroke="#173653" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="600" cy="288" r="198" fill="#173653"/>
+<polygon points="431.00,198.00 458.00,198.00 458.00,225.00 431.00,225.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="464.00,198.00 491.00,198.00 491.00,225.00 464.00,225.00" fill="#56b8b2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="497.00,198.00 524.00,198.00 524.00,225.00 497.00,225.00" fill="#e67962" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="530.00,198.00 557.00,198.00 557.00,225.00 530.00,225.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="431.00,231.00 458.00,231.00 458.00,258.00 431.00,258.00" fill="#56b8b2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="464.00,231.00 491.00,231.00 491.00,258.00 464.00,258.00" fill="#e67962" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="497.00,231.00 524.00,231.00 524.00,258.00 497.00,258.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="530.00,231.00 557.00,231.00 557.00,258.00 530.00,258.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="431.00,264.00 458.00,264.00 458.00,291.00 431.00,291.00" fill="#e67962" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="464.00,264.00 491.00,264.00 491.00,291.00 464.00,291.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="497.00,264.00 524.00,264.00 524.00,291.00 497.00,291.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="530.00,264.00 557.00,264.00 557.00,291.00 530.00,291.00" fill="#56b8b2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="431.00,297.00 458.00,297.00 458.00,324.00 431.00,324.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="464.00,297.00 491.00,297.00 491.00,324.00 464.00,324.00" fill="#168d91" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="497.00,297.00 524.00,297.00 524.00,324.00 497.00,324.00" fill="#56b8b2" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="530.00,297.00 557.00,297.00 557.00,324.00 530.00,324.00" fill="#e67962" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="681.49,186.31 706.77,292.99 647.47,382.29 586.82,389.32 553.22,338.34 583.51,235.51" fill="#168d91" stroke="#f6f2e9" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="674.73,200.81 618.94,320.44 573.40,340.03 599.10,249.40" fill="#e67962" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="635" cy="286" r="13" fill="#f6f2e9"/>
+<text x="600" y="565" text-anchor="middle" font-family="Times New Roman" font-size="65" fill="#173653">Растр и вектор</text>
+<text x="600" y="622" text-anchor="middle" font-family="Times New Roman" font-size="29" fill="#168d91">Учебная эмблема</text>
+</svg>
